@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://bipdgsa11m4lo"]
+
+[ext_resource type="Script" uid="uid://hw5btorl2fre" path="res://Scenes/InventorySystem/InvSystemV2/inventory_system_v_2.gd" id="1_xjy2j"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3gngh"]
+bg_color = Color(0.4216354, 0, 0.18361863, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c3hcu"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(1, 1, 1, 0.39215687)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_57qmd"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_d0u6y"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d0u6y"]
+content_margin_left = 2.0
+content_margin_top = 2.0
+content_margin_right = 2.0
+content_margin_bottom = 2.0
+bg_color = Color(3.3210217e-06, 0.49688584, 0.5536726, 1)
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="Theme" id="Theme_yf5fn"]
+Button/styles/hover = SubResource("StyleBoxFlat_c3hcu")
+Button/styles/normal = SubResource("StyleBoxEmpty_57qmd")
+Button/styles/pressed = SubResource("StyleBoxEmpty_d0u6y")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_d0u6y")
+
+[node name="InventorySystemV2" type="PanelContainer" unique_id=1803152537]
+offset_right = 113.0
+offset_bottom = 87.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+script = ExtResource("1_xjy2j")
+
+[node name="TitleVBox" type="VBoxContainer" parent="." unique_id=980837552]
+layout_mode = 2
+
+[node name="TitleHbox" type="HBoxContainer" parent="TitleVBox" unique_id=134022335]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="TitleVBox/TitleHbox" unique_id=2134847251]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Inventory"
+
+[node name="ExitButton" type="Button" parent="TitleVBox/TitleHbox" unique_id=1608623461]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "X"
+
+[node name="InventoryContentsContainer" type="PanelContainer" parent="TitleVBox" unique_id=1714134232]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_3gngh")
+
+[node name="InventoryContentsVBox" type="VBoxContainer" parent="TitleVBox/InventoryContentsContainer" unique_id=1067883224]
+layout_mode = 2
+theme = SubResource("Theme_yf5fn")
+theme_override_constants/separation = 5
+
+[node name="RowHBox" type="HBoxContainer" parent="TitleVBox/InventoryContentsContainer/InventoryContentsVBox" unique_id=1635272034]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="SlotContainer" type="PanelContainer" parent="TitleVBox/InventoryContentsContainer/InventoryContentsVBox/RowHBox" unique_id=1754972360]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ItemTexture" type="TextureRect" parent="TitleVBox/InventoryContentsContainer/InventoryContentsVBox/RowHBox/SlotContainer" unique_id=641540552]
+layout_mode = 2
+expand_mode = 1
+
+[node name="Button" type="Button" parent="TitleVBox/InventoryContentsContainer/InventoryContentsVBox/RowHBox/SlotContainer" unique_id=2038228033]
+layout_mode = 2
+focus_mode = 0

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d340mw8qg8uhb"]
+
+[ext_resource type="Script" uid="uid://dc4stmshix7yn" path="res://Scenes/InventorySystem/inventory_system.gd" id="1_33uoe"]
+
+[node name="InventorySystem" type="CanvasLayer" unique_id=909350098]
+script = ExtResource("1_33uoe")
+
+[node name="InvBlocks" type="Node2D" parent="." unique_id=1199216270]
+
+[node name="StartingPoint" type="Marker2D" parent="InvBlocks" unique_id=1140837571]
+position = Vector2(18, 18)
+
+[node name="CurrentBlockPosH" type="Marker2D" parent="InvBlocks" unique_id=1224107931]
+position = Vector2(18, 18)
+
+[node name="CurrentBlockPosV" type="Marker2D" parent="InvBlocks" unique_id=765234059]
+position = Vector2(18, 18)
+
+[node name="Blocks" type="Node2D" parent="InvBlocks" unique_id=426392828]
