@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dy1yjaujuvwue"]
+
+[ext_resource type="Script" uid="uid://o31fa4nvc0h5" path="res://Scenes/StatSystem/stat_system.gd" id="1_7pth0"]
+
+[node name="StatSystem" type="Control" unique_id=1493441604]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 64.0
+offset_bottom = 16.0
+script = ExtResource("1_7pth0")
+
+[connection signal="all_damage_modifer_change" from="." to="." method="_on_all_damage_modifer_change"]
+[connection signal="aoe_damage_change" from="." to="." method="_on_aoe_damage_change"]
+[connection signal="health_change" from="." to="." method="_on_health_change"]
+[connection signal="health_depleted" from="." to="." method="_on_health_depleted"]
+[connection signal="luck_change" from="." to="." method="_on_luck_change"]
+[connection signal="movement_speed_modifier_change" from="." to="." method="_on_movement_speed_modifier_change"]
+[connection signal="ranged_damage_change" from="." to="." method="_on_ranged_damage_change"]
+[connection signal="reset_all_signal" from="." to="." method="_on_reset_all_signal"]
+[connection signal="set_health" from="." to="." method="_on_set_health"]
